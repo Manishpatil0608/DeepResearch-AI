@@ -1,0 +1,9 @@
+flowchart TD
+    Start([User Request]) --> Plan[1. Planning Stage]
+    Plan -->|Formulates outline & queries| Search[2. Search & Fetch Stage]
+    Search -->|Crawling global indices| Content[3. Content Extraction]
+    Content -->|Scrapes web pages| Cred[4. Credibility Analysis]
+    Cred -->|Assess reliability factors| Synth[5. Synthesis Stage]
+    Synth -->|Extracts insights & aligns citations| Write[6. Writing Stage]
+    Write -->|Drafts sections & bibliographies| Export[7. Export Stage]
+    Export -->|Compiles PDF/HTML/MD documents| Done([Completed])

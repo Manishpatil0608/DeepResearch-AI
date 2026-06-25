@@ -1,0 +1,45 @@
+flowchart TD
+    subgraph Client ["Client Layer (React + TS)"]
+        UI["React Web Dashboard"]
+        View["Report Viewer / Source Explorer"]
+    end
+
+    subgraph Server ["FastAPI Backend Server"]
+        API["FastAPI Routing Engine"]
+        Jobs["Background Task Worker"]
+        Graph["LangGraph Orchestrator"]
+        Cache["InMemory State Database"]
+    end
+
+    subgraph Agents ["Multi-Agent Pipeline"]
+        Planner["Planning Agent"]
+        Searcher["Scraper / Web Crawler"]
+        Synthesizer["Synthesize Agent"]
+        Writer["Report Writer Agent"]
+        Exporter["Document Export Engine"]
+    end
+
+    subgraph LLM ["External Intelligence"]
+        Ollama["Local Ollama Service"]
+        Tavily["Tavily Search API"]
+    end
+
+    UI -->|POST /api/research| API
+    API -->|Spawns job| Jobs
+    Jobs -->|Starts workflow| Graph
+    Graph -->|Store status| Cache
+    API -->|GET /api/status/{id}| Cache
+
+    Graph --> Planner
+    Graph --> Searcher
+    Graph --> Synthesizer
+    Graph --> Writer
+    Graph --> Exporter
+
+    Planner -->|Generate plan| Ollama
+    Searcher -->|Web Search| Tavily
+    Synthesizer -->|Factual validation| Ollama
+    Writer -->|Draft Report| Ollama
+    Exporter -->|Generates assets| PDF["PDF (.pdf)"]
+    Exporter -->|Generates assets| HTML["HTML (.html)"]
+    Exporter -->|Generates assets| MD["Markdown (.md)"]

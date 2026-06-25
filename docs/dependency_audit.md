@@ -1,0 +1,16 @@
+# Dependency Audit
+
+- **langchain-openai**: Installed (Version: 1.3.2)
+- **chainlit**: Installed (Version: 2.11.1)
+- **duckduckgo-search**: Installed (Version: 8.1.1)
+- **tavily-python**: Installed (Version: 0.7.26)
+- **langgraph**: Installed (Version: 1.2.5)
+- **langchain**: Installed (Version: 1.3.10)
+- **langchain-community**: Installed (Version: 0.4.2)
+- **langchain-google-genai**: Installed (Version: 4.2.5)
+- **pydantic**: Installed (Version: 2.11.7)
+- **pydantic-settings**: Installed (Version: 2.10.1)
+- **httpx**: Installed (Version: 0.28.1)
+- **beautifulsoup4**: Installed (Version: 4.12.2)
+- **markdown**: Installed (Version: 3.10.2)
+- **pytest**: Installed (Version: 8.4.1)

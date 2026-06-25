@@ -1,0 +1,56 @@
+=== STEP 1 ===
+STDOUT:
+Provider: gemini
+Model: gemini-1.5-flash
+Search: tavily
+
+STDERR:
+
+
+=== STEP 2 ===
+STDOUT:
+ChatGoogleGenerativeAI
+gemini-1.5-pro
+
+STDERR:
+
+
+=== STEP 3 ===
+STDOUT:
+GRAPH_OK
+
+STDERR:
+
+
+=== STEP 4 ===
+STDOUT:
+
+STDERR:
+INFO:__main__:Starting research on: What is Agentic AI?
+INFO:__main__:Using Provider: gemini
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+ERROR:src.agents:Planning attempt 1 failed: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+ERROR:src.agents:Planning attempt 2 failed: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+ERROR:src.agents:Planning attempt 3 failed: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+ERROR:src.graph:Planning failed: Planning failed: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+ERROR:__main__:Research failed: Planning failed: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-47' coro=<BaseApiClient.aclose() running at C:\Users\manis\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py:2174>>
+C:\Users\manis\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:712: RuntimeWarning: coroutine 'BaseApiClient.aclose' was never awaited
+  self._ready.clear()
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-48' coro=<BaseApiClient.aclose() running at C:\Users\manis\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py:2174>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-49' coro=<BaseApiClient.aclose() running at C:\Users\manis\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py:2174>>
+
+
+=== STEP 5 ===
+STDOUT:
+TavilyProvider
+
+STDERR:
+
+

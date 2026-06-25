@@ -1,0 +1,19 @@
+graph TD
+    Client[React Dashboard] -->|HTTP Requests| API[FastAPI Entry point]
+    API -->|Polling Status| Memory[In-Memory Job States]
+    API -->|Trigger Job| Background[Background Tasks Worker]
+    Background -->|Runs Graph| LangGraph[LangGraph Execution State Machine]
+
+    subgraph LangGraph Nodes
+        LangGraph --> NodePlan[Planner Node]
+        LangGraph --> NodeSearch[Search Node]
+        LangGraph --> NodeSynth[Synthesize Node]
+        LangGraph --> NodeWrite[Writer Node]
+        LangGraph --> NodeExport[Exporter Node]
+    end
+
+    NodePlan -->|Prompts| Ollama[Ollama LLM Engine]
+    NodeSearch -->|Query API| Tavily[Tavily Search Engine]
+    NodeSynth -->|Analyze facts| Ollama
+    NodeWrite -->|Draft formatting| Ollama
+    NodeExport -->|Generate Files| Files[PDF / HTML / Markdown Files]

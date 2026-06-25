@@ -1,0 +1,7 @@
+flowchart TD
+    Start[Synthesized Insights] --> RenderMD[1. Parse Markdown Content]
+    RenderMD --> AlignCit[2. Align Citation Tags]
+    AlignCit --> RenderHTML[3. Render HTML template via Jinja2]
+    RenderHTML --> GenAssets[4. PDF generation via WeasyPrint]
+    GenAssets --> Save[5. Save assets to job_id folder]
+    Save --> Ready[6. FileResponse downloads available]

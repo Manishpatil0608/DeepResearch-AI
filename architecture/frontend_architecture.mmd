@@ -1,0 +1,15 @@
+graph TD
+    App[App.tsx] --> Canvas[BackgroundCanvas]
+    App --> Header[Sticky Navigation Header]
+    App --> Main[Main Content Area]
+    App --> Footer[Rebranded Footer]
+
+    Main --> Landing[LandingPage]
+    Main --> Tracker[ProgressTracker]
+    Main --> Results[Results Panel]
+
+    Results --> Stats[StatsCards]
+    Results --> Findings[FindingsPanel]
+    Results --> Downloads[DownloadCenter]
+    Results --> Explorer[SourceExplorer]
+    Results --> Viewer[ReportViewer]

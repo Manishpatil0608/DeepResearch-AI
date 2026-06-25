@@ -1,0 +1,34 @@
+sequenceDiagram
+    autonumber
+    actor User as User
+    participant Dash as React Dashboard
+    participant API as FastAPI Server
+    participant State as Memory Database
+    participant Worker as Background Task
+    participant Engine as LangGraph Workflow
+
+    User->>Dash: Input topic & click Generate
+    Dash->>API: POST /api/research {topic, mode, ...}
+    API->>State: Initialize Job ID with stage "planning"
+    API->>Worker: Enqueue background execution
+    API-->>Dash: Return {job_id: "uuid"}
+    Note over Dash: Start Polling Loop (2s interval)
+    
+    activate Worker
+    Worker->>Engine: Start research workflow
+    loop Polling
+        Dash->>API: GET /api/status/{job_id}
+        API->>State: Fetch status
+        API-->>Dash: Return status & logs
+    end
+
+    Engine->>Engine: Process pipeline stages
+    Engine->>State: Update stage ("search", "synthesize", "write")
+    Engine->>Engine: Generate reports & save to job folder
+    Engine->>State: Update stage to "completed"
+    deactivate Worker
+
+    Dash->>API: GET /api/report/{job_id} (Completed)
+    API->>State: Fetch final results
+    API-->>Dash: Return sources, findings, report content
+    User->>Dash: View results & download exports
