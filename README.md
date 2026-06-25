@@ -92,7 +92,7 @@ flowchart TD
     API -->|Spawns job| Jobs
     Jobs -->|Starts workflow| Graph
     Graph -->|Store status| Cache
-    API -->|GET /api/status/{id}| Cache
+    API -->|"GET /api/status/{id}"| Cache
 
     Graph --> Planner
     Graph --> Searcher
