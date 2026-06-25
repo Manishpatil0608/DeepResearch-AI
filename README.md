@@ -29,26 +29,11 @@ Developed by **Manish Patil**, DeepResearch AI bridges the gap between deep ling
 
 ## Showcase & Demonstrations
 
-### Screenshots
-
-#### 1. Rebranded Web Dashboard & Landing Page
-![Landing Page](images/landing_page_placeholder.png)
-*Placeholder: upload `landing_page.png` to `/images` to display the rebrand dashboard screen featuring depth selectors and format toggles.*
-
-#### 2. Live Research Progress & Terminal Logs
-![Planning & Search Stages](images/progress_tracker_placeholder.png)
-*Placeholder: upload `progress_tracker.png` to `/images` to showcase the glowing steps, active phase pulse alerts, and uvicorn console simulator.*
-
-#### 3. Synthesized Insights, Source Explorer, & Report Previewer
-![Completed Dashboard](images/completed_dashboard_placeholder.png)
-*Placeholder: upload `completed_dashboard.png` to `/images` to illustrate stats counter animations, credibility badges, search filter drawer, and markdown viewport.*
-
----
-
 ### Platform Walkthrough Demo Video
 
-A video overview showing the complete execution flow from input query to document export is located at:
-* **Asset Path**: `assets/demo.mp4`
+Watch the complete DeepResearch AI workflow in action.
+
+* **Demo Video Path**: [assets/demo.mp4](assets/demo.mp4)
 
 > [!TIP]
 > **Professional GitHub Release Approach**: To display the video inline on your GitHub repository, upload `demo.mp4` into the `assets/` directory of your branch, or upload it to your **GitHub Releases** page and replace the reference below with the direct media URL.
@@ -56,6 +41,7 @@ A video overview showing the complete execution flow from input query to documen
 > ```markdown
 > [[Click to Play Walkthrough Video]](https://github.com/manishpatil/deep-research-ai/raw/main/assets/demo.mp4)
 > ```
+
 
 ---
 
