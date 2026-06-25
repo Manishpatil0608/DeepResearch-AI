@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-research-agent"
+version = "1.0.0"
+description = "A multi-agent system for autonomous deep web research"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.2.0",
+    "langchain-openai>=0.1.0",
+    "langchain-google-genai>=1.0.0",
+    "langchain-ollama>=0.1.0",
+    "langgraph>=0.1.0",
+    "langgraph-checkpoint-sqlite>=0.1.0",
+    "chainlit>=1.1.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "duckduckgo-search>=6.0.0",
+    "tavily-python>=0.3.0",
+    "beautifulsoup4>=4.12.0",
+    "httpx>=0.27.0",
+    "markdown>=3.6"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0"
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]

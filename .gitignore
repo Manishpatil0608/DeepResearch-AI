@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+*.log
+
+# Node / React (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+frontend/.next/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.eslintcache
+
+# Logs and databases
+*.log
+*.log.*
+*.sql
+*.sqlite
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Project Caches / Debug
+.cache/
+.chainlit/
+last_state.json
+signature_output.txt
+final_output.txt
+tail_output.txt
+ast_dump.txt
+tree_out.txt
+*.pdf
+*.html
+!frontend/index.html
+!docs/**/*.html
+
